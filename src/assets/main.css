@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+
+@layer components {
+  /* Item seleccionado */
+  select option:checked {
+    @apply bg-emerald-600 text-white;
+  }
+
+  /* Item bajo el puntero (hover en la lista desplegada) */
+  select option:hover,
+  select option:focus {
+    @apply bg-emerald-500 text-white;
+  }
+
+  /* En dark mode */
+  .dark select option:hover,
+  .dark select option:focus {
+    @apply bg-emerald-400 text-white;
+  }
+}
+
